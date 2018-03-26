@@ -46,7 +46,7 @@ Note that every modification to the GUI is not automatically displayed. This is 
 gui...
 button(1, 1) {
     item(Material.DIRT) {}
-    action {
+    onClick {
         this@button.item.lore.add("Another String")
         this@GuiScreen.refresh()
     }
